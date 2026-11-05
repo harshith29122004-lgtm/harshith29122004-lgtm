@@ -1,64 +1,81 @@
 # Hi, I'm Harshith D S 👋
 
-**Software Developer | Python • Full-Stack Web • Android • AI & Data**
+**Software Developer | Python • TypeScript • React • AI Applications**
 
-I build practical applications and enjoy working across frontend development, Python automation, Android, and applied AI. I focus on learning by building, writing maintainable code, and documenting how projects work.
+I am an Information Science and Engineering graduate who enjoys building practical software projects. I have worked on Python automation and computer vision, full-stack web applications, REST APIs, and AI-powered tools. I learn by building, testing, and documenting projects.
 
-- 🎓 Information Science and Engineering background
-- 💻 Interested in software engineering, application development, AI/ML, and data analytics
-- 🧩 Enjoy turning ideas into working projects and improving them through testing
-- 🤝 Open to collaboration and entry-level software development opportunities
-
-## Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Languages | Python, Java, JavaScript, Kotlin, SQL |
-| Frontend | React, TypeScript, HTML, CSS, Vite |
-| Backend | Node.js, Express, REST API fundamentals |
-| Android | Kotlin, Jetpack Compose, Android Studio |
-| AI & Computer Vision | OpenCV, MediaPipe, Whisper, Gemini API integration |
-| Data | MySQL, Power BI |
-| Tools | Git, GitHub, VS Code |
+- 🎓 Information Science and Engineering
+- 💻 Interested in Python development, full-stack engineering, AI applications, and data analytics
+- 🛠️ Comfortable exploring APIs, debugging, and turning ideas into working prototypes
+- 🤝 Open to entry-level software development and AI application opportunities
 
 ## Featured Projects
 
-### 1. SpendSense — Expense Manager
-[Repository](https://github.com/harshith29122004-lgtm/SPENDSENSEAPP) · [CI workflow](https://github.com/harshith29122004-lgtm/SPENDSENSEAPP/actions)
+### 1. AI Company Research Agent
+[View repository](https://github.com/harshith29122004-lgtm/ai-company-research-agent)
 
-A React and TypeScript expense-management prototype with transaction tracking, budget views, charts, and AI-generated expense insights. The Gemini integration now uses a server-side API rather than exposing the key in the browser bundle.
+A Python agent that collects public web-search evidence about a company and creates a structured research brief. Includes a FastAPI endpoint, command-line interface, Serper search integration, and an OpenRouter-compatible LLM integration.
 
-**Stack:** React, TypeScript, Vite, Node.js, Google GenAI, Recharts
+**Tech:** Python, FastAPI, REST APIs, Serper, OpenRouter, Pytest
 
-> Project limitation: demo sign-in and application data remain browser-local; this is not production authentication or a production financial service.
+### 2. ProofStack — Evidence-first Document Workspace
+[View repository](https://github.com/harshith29122004-lgtm/proofstack)
 
-### 2. Karnataka Theatre & Cinema Guide
-[Repository](https://github.com/harshith29122004-lgtm/harshith-ds) · [CI workflow](https://github.com/harshith29122004-lgtm/harshith-ds/actions)
+A local-first document workspace prototype that extracts text from common office files, indexes evidence passages, and retrieves relevant excerpts with source locations. The project focuses on traceability and clearly communicates its current limitations.
 
-A React and TypeScript guide showcasing a curated set of theatre and cinema venues in Karnataka, with a conversational interface powered through a server-side Gemini API.
+**Tech:** TypeScript, React, Express, document parsing, retrieval
 
-**Stack:** React, TypeScript, Vite, Node.js, Google GenAI
+### 3. Orbit — GitHub Analytics Dashboard
+[View repository](https://github.com/harshith29122004-lgtm/github-analytics-dashboard)
 
-> Project limitation: venue information is curated static sample data; live showtimes and ticket availability are not provided.
+A full-stack dashboard that uses the GitHub REST API to display public profile and repository metrics, charts, and paginated repository results. Includes caching, request coalescing, validation, and API error handling.
 
-### 3. Touchless Virtual Keyboard
-[Repository](https://github.com/harshith29122004-lgtm/VIRTUAL-KEYBOARD-) · [CI workflow](https://github.com/harshith29122004-lgtm/VIRTUAL-KEYBOARD-/actions)
+**Tech:** React, TypeScript, Node.js, Express, GitHub REST API, Recharts, Zod
 
-A Python computer-vision project that tracks hand landmarks through a webcam. Users hover over on-screen keys with an index finger and select them with a thumb-index pinch gesture.
+### 4. Touchless Virtual Keyboard
+[View repository](https://github.com/harshith29122004-lgtm/VIRTUAL-KEYBOARD-)
 
-**Stack:** Python, OpenCV, MediaPipe
+A computer-vision project that tracks hand landmarks through a webcam and lets users interact with an on-screen keyboard using finger gestures.
 
-## Engineering Practices
+**Tech:** Python, OpenCV, MediaPipe
 
-- GitHub Actions workflows for automated build, syntax, and unit-test checks.
-- Server-side handling for Gemini API credentials in projects that use the API.
-- Project READMEs with setup instructions, limitations, and security notes.
+### 5. SpendSense — Expense Manager
+[View repository](https://github.com/harshith29122004-lgtm/SPENDSENSEAPP)
+
+A React and TypeScript expense-management prototype with transaction tracking, budget views, charts, and AI-generated spending insights. It is a learning prototype, not a production financial service.
+
+**Tech:** React, TypeScript, Vite, Node.js, Google GenAI, Recharts
+
+### 6. Karnataka Theatre & Cinema Guide
+[View repository](https://github.com/harshith29122004-lgtm/harshith-ds)
+
+A web application presenting a curated set of theatre and cinema venues in Karnataka, with a conversational interface. Venue information is sample content and is not a live showtime or ticketing service.
+
+**Tech:** React, TypeScript, Vite, Node.js, Google GenAI
+
+## Skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, Java, JavaScript, TypeScript, Kotlin, SQL |
+| Frontend | React, HTML, CSS, Vite |
+| Backend & APIs | Node.js, Express, FastAPI, REST APIs |
+| AI & Computer Vision | LLM API integration, prompt design, OpenCV, MediaPipe |
+| Data | MySQL, Power BI |
+| Android | Kotlin, Jetpack Compose |
+| Tools | Git, GitHub, VS Code, Android Studio |
+
+## How I Work
+
+- Build small, focused applications to practise concepts.
+- Keep API credentials in server-side environment variables.
+- Document setup instructions, architecture, and known limitations.
+- Use tests and automated checks where available.
+- Treat AI-generated results as suggestions that need verification.
 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/harshith-ds-7a786030b/)
 - [GitHub](https://github.com/harshith29122004-lgtm)
 
----
-
-*Thanks for visiting my profile. Feel free to explore the repositories and their documentation.*
+Thanks for visiting. Feel free to explore the repositories and their documentation.

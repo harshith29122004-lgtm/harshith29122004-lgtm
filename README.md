@@ -4,7 +4,7 @@
 
 Information Science & Engineering graduate (2026) focused on building full-stack applications, REST APIs, data-driven interfaces and practical AI tools.
 
-[**Explore my portfolio ↗**](https://harshith29122004-lgtm.github.io/portfolio/) · [Résumé PDF](https://harshith29122004-lgtm.github.io/portfolio/assets/Harshith-DS-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshith-ds-7a786030b/)
+[**Explore my portfolio ↗**](https://harshith29122004-lgtm.github.io/portfolio/) · [Resume PDF](https://harshith29122004-lgtm.github.io/portfolio/assets/Harshith-DS-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshith-ds-7a786030b/)
 
 Open to entry-level software development, Python, full-stack and AI application engineering roles.
 

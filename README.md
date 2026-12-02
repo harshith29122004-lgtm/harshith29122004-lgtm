@@ -1,81 +1,84 @@
-# Hi, I'm Harshith D S 👋
+# Harshith D S
 
-**Software Developer | Python • TypeScript • React • AI Applications**
+**Software & AI Application Developer** · Bengaluru, Karnataka, India
 
-I am an Information Science and Engineering graduate who enjoys building practical software projects. I have worked on Python automation and computer vision, full-stack web applications, REST APIs, and AI-powered tools. I learn by building, testing, and documenting projects.
+Information Science & Engineering graduate (2026) focused on building full-stack applications, REST APIs, data-driven interfaces and practical AI tools.
 
-- 🎓 Information Science and Engineering
-- 💻 Interested in Python development, full-stack engineering, AI applications, and data analytics
-- 🛠️ Comfortable exploring APIs, debugging, and turning ideas into working prototypes
-- 🤝 Open to entry-level software development and AI application opportunities
+[**Explore my portfolio ↗**](https://harshith29122004-lgtm.github.io/portfolio/) · [Résumé PDF](https://harshith29122004-lgtm.github.io/portfolio/assets/Harshith-DS-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshith-ds-7a786030b/)
 
-## Featured Projects
+Open to entry-level software development, Python, full-stack and AI application engineering roles.
 
-### 1. AI Company Research Agent
-[View repository](https://github.com/harshith29122004-lgtm/ai-company-research-agent)
+## Selected engineering work
 
-A Python agent that collects public web-search evidence about a company and creates a structured research brief. Includes a FastAPI endpoint, command-line interface, Serper search integration, and an OpenRouter-compatible LLM integration.
+Six projects with interactive demonstrations, source or companion code, system architecture and engineering case studies.
 
-**Tech:** Python, FastAPI, REST APIs, Serper, OpenRouter, Pytest
+| Project | What it demonstrates | Explore |
+|---|---|---|
+| **Atlas — Company Research Agent** | FastAPI, reference retrieval, optional LLM analysis, report export and provider fallbacks | [Live demo](https://harshith-company-research-agent.onrender.com/) · [Code](https://github.com/harshith29122004-lgtm/ai-company-research-agent) |
+| **Orbit — GitHub Analytics** | React/TypeScript, Express, REST pagination, caching and rate-limit handling | [Live demo](https://harshith-orbit-analytics.onrender.com/) · [Code](https://github.com/harshith29122004-lgtm/github-analytics-dashboard) |
+| **ProofStack — Evidence Workspace** | Document indexing, lexical retrieval, source locations and evidence export | [Browser demo](https://harshith29122004-lgtm.github.io/portfolio/demos/proofstack.html) · [Code](https://github.com/harshith29122004-lgtm/proofstack) |
+| **SpendSense — Expense Manager** | React/TypeScript, transaction validation, deterministic calculations and optional Gemini | [Live demo](https://harshith-spendsense.onrender.com/) · [Code](https://github.com/harshith29122004-lgtm/SPENDSENSEAPP) |
+| **FrameBrief — Video Clip Planner** | Transcript parsing, keyword selection, merged clip ranges and JSON export | [Browser demo](https://harshith29122004-lgtm.github.io/portfolio/demos/framebrief.html) · [Code](https://github.com/harshith29122004-lgtm/portfolio/blob/main/demos/framebrief.html) |
+| **AirKeys — Virtual Keyboard** | Python, OpenCV, MediaPipe and browser-based manual/gesture input | [Browser demo](https://harshith29122004-lgtm.github.io/portfolio/demos/airkeys.html) · [Code](https://github.com/harshith29122004-lgtm/VIRTUAL-KEYBOARD-) |
 
-### 2. ProofStack — Evidence-first Document Workspace
-[View repository](https://github.com/harshith29122004-lgtm/proofstack)
+<details open>
+<summary><b>Application previews — genuine browser captures</b></summary>
 
-A local-first document workspace prototype that extracts text from common office files, indexes evidence passages, and retrieves relevant excerpts with source locations. The project focuses on traceability and clearly communicates its current limitations.
+<table>
+<tr>
+<td width="50%"><a href="https://harshith-company-research-agent.onrender.com/"><img src="https://raw.githubusercontent.com/harshith29122004-lgtm/portfolio/main/assets/screenshots/atlas.webp" width="400" alt="Source-backed reference report"></a><br><b>Atlas</b> · Source-backed reference report</td>
+<td width="50%"><a href="https://harshith-orbit-analytics.onrender.com/"><img src="https://raw.githubusercontent.com/harshith29122004-lgtm/portfolio/main/assets/screenshots/orbit.webp" width="400" alt="Live public GitHub analytics"></a><br><b>Orbit</b> · Live public GitHub analytics</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://harshith29122004-lgtm.github.io/portfolio/demos/proofstack.html"><img src="https://raw.githubusercontent.com/harshith29122004-lgtm/portfolio/main/assets/screenshots/proofstack.webp" width="400" alt="Synthetic document search"></a><br><b>ProofStack</b> · Synthetic document search</td>
+<td width="50%"><a href="https://harshith-spendsense.onrender.com/"><img src="https://raw.githubusercontent.com/harshith29122004-lgtm/portfolio/main/assets/screenshots/spendsense.webp" width="400" alt="Synthetic expense workspace"></a><br><b>SpendSense</b> · Synthetic expense workspace</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://harshith29122004-lgtm.github.io/portfolio/demos/framebrief.html"><img src="https://raw.githubusercontent.com/harshith29122004-lgtm/portfolio/main/assets/screenshots/framebrief.webp" width="400" alt="Transcript-based clip plan"></a><br><b>FrameBrief</b> · Transcript-based clip plan</td>
+<td width="50%"><a href="https://harshith29122004-lgtm.github.io/portfolio/demos/airkeys.html"><img src="https://raw.githubusercontent.com/harshith29122004-lgtm/portfolio/main/assets/screenshots/airkeys.webp" width="400" alt="Manual keyboard test"></a><br><b>AirKeys</b> · Manual keyboard test</td>
+</tr>
+</table>
 
-**Tech:** TypeScript, React, Express, document parsing, retrieval
+</details>
 
-### 3. Orbit — GitHub Analytics Dashboard
-[View repository](https://github.com/harshith29122004-lgtm/github-analytics-dashboard)
+**Demo notes:** Free server hosting can require a cold start. AI features depend on external providers. SpendSense uses synthetic data and browser-local prototype authentication. ProofStack, FrameBrief and AirKeys are browser companions; camera inference is not independently verified. FrameBrief requires captions and does not perform hosted speech transcription.
 
-A full-stack dashboard that uses the GitHub REST API to display public profile and repository metrics, charts, and paginated repository results. Includes caching, request coalescing, validation, and API error handling.
-
-**Tech:** React, TypeScript, Node.js, Express, GitHub REST API, Recharts, Zod
-
-### 4. Touchless Virtual Keyboard
-[View repository](https://github.com/harshith29122004-lgtm/VIRTUAL-KEYBOARD-)
-
-A computer-vision project that tracks hand landmarks through a webcam and lets users interact with an on-screen keyboard using finger gestures.
-
-**Tech:** Python, OpenCV, MediaPipe
-
-### 5. SpendSense — Expense Manager
-[View repository](https://github.com/harshith29122004-lgtm/SPENDSENSEAPP)
-
-A React and TypeScript expense-management prototype with transaction tracking, budget views, charts, and AI-generated spending insights. It is a learning prototype, not a production financial service.
-
-**Tech:** React, TypeScript, Vite, Node.js, Google GenAI, Recharts
-
-### 6. Karnataka Theatre & Cinema Guide
-[View repository](https://github.com/harshith29122004-lgtm/harshith-ds)
-
-A web application presenting a curated set of theatre and cinema venues in Karnataka, with a conversational interface. Venue information is sample content and is not a live showtime or ticketing service.
-
-**Tech:** React, TypeScript, Vite, Node.js, Google GenAI
-
-## Skills
+## Technical skills
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, Java, JavaScript, TypeScript, Kotlin, SQL |
-| Frontend | React, HTML, CSS, Vite |
-| Backend & APIs | Node.js, Express, FastAPI, REST APIs |
-| AI & Computer Vision | LLM API integration, prompt design, OpenCV, MediaPipe |
-| Data | MySQL, Power BI |
-| Android | Kotlin, Jetpack Compose |
-| Tools | Git, GitHub, VS Code, Android Studio |
+| Programming | Python, Java, C/C++, JavaScript, TypeScript, SQL, Kotlin |
+| Backend | FastAPI, Node.js, Express, REST APIs, request validation |
+| Frontend | React, HTML, CSS, Vite, responsive interfaces |
+| Data & analytics | MySQL, SQLite, Power BI, interactive charts |
+| AI & computer vision | OpenRouter, Gemini API, Whisper, OpenCV, MediaPipe |
+| Mobile | Kotlin, Jetpack Compose, Android Studio |
+| Engineering tools | Git, GitHub, Pytest, Playwright, CI workflows |
 
-## How I Work
+## Engineering evidence
 
-- Build small, focused applications to practise concepts.
-- Keep API credentials in server-side environment variables.
-- Document setup instructions, architecture, and known limitations.
-- Use tests and automated checks where available.
-- Treat AI-generated results as suggestions that need verification.
+[![Portfolio browser checks](https://github.com/harshith29122004-lgtm/portfolio/actions/workflows/browser-checks.yml/badge.svg)](https://github.com/harshith29122004-lgtm/portfolio/actions/workflows/browser-checks.yml)
+[![Hosted app checks](https://github.com/harshith29122004-lgtm/portfolio/actions/workflows/hosted-evidence.yml/badge.svg)](https://github.com/harshith29122004-lgtm/portfolio/actions/workflows/hosted-evidence.yml)
 
-## Connect
+- [Portfolio architecture and case studies](https://harshith29122004-lgtm.github.io/portfolio/#work)
+- [Live hosted browser verification (successful run)](https://github.com/harshith29122004-lgtm/portfolio/actions/runs/46913982389)
+- [Atlas Python checks](https://github.com/harshith29122004-lgtm/ai-company-research-agent/actions) · [Orbit checks](https://github.com/harshith29122004-lgtm/github-analytics-dashboard/actions) · [SpendSense checks](https://github.com/harshith29122004-lgtm/SPENDSENSEAPP/actions)
+- Reproducible setup instructions, validation tests and documented limitations in project READMEs.
 
-- [LinkedIn](https://www.linkedin.com/in/harshith-ds-7a786030b/)
-- [GitHub](https://github.com/harshith29122004-lgtm)
+## Additional repositories
 
-Thanks for visiting. Feel free to explore the repositories and their documentation.
+These are local-development projects; public hosted demos have not been verified.
+
+| Repository | Focus |
+|---|---|
+| [SentinelPulse](https://github.com/harshith29122004-lgtm/sentinel-pulse) | FastAPI security telemetry and SQLite alerts |
+| [Multi-platform posting API](https://github.com/harshith29122004-lgtm/dxora-multi-platform-posting) | Validated provider connectors and per-platform results |
+| [Website link analysis API](https://github.com/harshith29122004-lgtm/dxora-website-link-analysis) | AI-assisted website analysis and SEO recommendations |
+| [Customer record matching](https://github.com/harshith29122004-lgtm/greyquill-fde-customer-matching) | Python pair scoring and record linkage |
+| [Karnataka theatre guide](https://github.com/harshith29122004-lgtm/harshith-ds) | React venue guide and conversational interface |
+
+## Education
+
+**B.E. Information Science & Engineering**, Rajeev Institute of Technology (VTU), 2026.
+
+[Portfolio](https://harshith29122004-lgtm.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/harshith-ds-7a786030b/)
